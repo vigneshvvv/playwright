@@ -1,0 +1,83 @@
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+npm init -y
+
+npm install -D @playwright/test
+
+npm config get registry
+
+npx playwright install
+
+npm install --save-dev-typescript  -- to install typescript
+
+npx tsc -v 
+
+npm install typescript
+
+npm install --save-dev ts-node  --> to run ts file directly on node js
+
+npx tsc --init
+
+npm init playwright@latest --> to add test and other configs
+
+npx playwright test -> to run the test
+
+npx plawright test --headed
+
+npx playwright install webkit --force
+
+npx plawright test --project=chromium
+
+
+
+data types
+
+Integer -> number -> 0, 1
+
+String -> wording -> ""
+Boolean -> True/False
+float -> point number
+
+
+variables -> 
+
+name = "Vignesh"
+
+a= 10
+----------------------------
+Access Modifiers 
+
+let -> modifiable 
+const -> non modifiable 
+
+var -> 
+
+let name: string = "Vignesh"
+let id: number = 10
+let isAvailable: boolean = true
+
+---command to run ts file-----------
+
+ts-node sample.ts
+npx tsx sample.ts
+
+--------------------------------
+
+
+math operation
+
++ -> addtion
+- -> sub
+* -> multiplication
+/ -> division
+% -> modulus
+
+>   === greater than
+<    == less than
+>=   greater than or equal to 
+<=  less than or equal to 
+
+++ -> append operation
+-- -> decrement operation
+
+== -> equals to a =10  b ='10' -> True 
+=== -> equals to  
