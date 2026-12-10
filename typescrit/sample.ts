@@ -35,3 +35,49 @@ let d = "10";
 
 console.log(cw == d)
 console.log(cw === d)
+
+let isLoggedIn = true
+
+if(isLoggedIn){
+    console.log("logged in")
+}else{
+    console.log("login Failed")
+}
+
+let isAllowed = false
+
+if(isLoggedIn || isAllowed){
+    console.log("you are permitted")
+}
+else{
+    console.log("Access Denied")
+}
+
+let day = "Mon"
+
+if(day == "Mon"){
+    console.log("start of the week")
+}else if(day == "Tue"){
+    console.log("Second day")
+}else{
+    console.log("just a normal day")
+}
+
+switch(day){
+    case "Mon":
+        console.log("Start");
+        break;
+    case "Tue":
+        console.log(2);
+        break;
+    case "Wed":
+        console.log(3);
+        break;
+    default:
+        console.log("Default day")
+}
+
+let number = 11;
+
+let result = number%2 === 0 ? "Even" : "Odd"
+console.log(result)
